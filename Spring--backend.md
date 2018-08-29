@@ -24,10 +24,24 @@ XML file contains:
 * b. soap header
 * c. soap body
 
+Sample function of a http protocol provided by REST:
+* get
+* put -update sth
+* post -create sth
+
+Sample status codes of a http protocol:
+* http status codes
+* 200 -proper response?
+* 201 -resource is created
+* 404 -not found
+* 500 -internal server error
+
+resource has an uri (Uniform Resource Identifier)
+* /user/etroya/bot/1
+* /user/etroya/bot/1/site/insta
+
 
 ## 2. Start project
-
-
 
 REST + spring
 ## 1. Overview
