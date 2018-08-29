@@ -1,0 +1,1 @@
+Page with some info about frontend of Wymiatacz app. Front is based on Angular js
