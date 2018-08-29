@@ -1,0 +1,14 @@
+# Web Services
+
+1. What is it?
+Web Sevice (WS) -software system esigned to support interoperable machine-to-machine interaction over a network.
+
+
+              ----------Request-------->
+ Weather app  |                        |Holiday app
+              <--------Response---------
+
+2. Terminology
+3. SOAP web services
+4. RESTful Webservces
+5. SOAP vs RESTful
