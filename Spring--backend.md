@@ -36,9 +36,12 @@ Sample status codes of a http protocol:
 * 404 -not found
 * 500 -internal server error
 
-resource has an uri (Uniform Resource Identifier)
+Resource has an URI (Uniform Resource Identifier) and could have different repersentations: xml, html,json (most popular). Transport layer is only on HTTP.
+Sample URIs:
 * /user/etroya/bot/1
 * /user/etroya/bot/1/site/insta
+
+There is no standard to specify information about service. Can be used: Swagger (most popular), Wadl)
 
 
 ## 2. Start project
